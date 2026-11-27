@@ -1,152 +1,78 @@
-<!--
-  ╔══════════════════════════════════════════════════════════╗
-  ║   D E M I D 6  —  Developer · Engineer · Explorer        ║
-  ║   Low-level & High-level · Systems · Web · Math · Nets   ║
-  ╚══════════════════════════════════════════════════════════╝
--->
-
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=200&section=header&text=Demid6&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Engineer%20%E2%80%A2%20Explorer&descAlignY=60&descColor=c9d1d9" />
+          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=Demid6&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
   <source media="(prefers-color-scheme: light)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:e0e0e0&height=200&section=header&text=Demid6&fontSize=80&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Engineer%20%E2%80%A2%20Explorer&descAlignY=60&descColor=333333" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:e0e0e0&height=200&section=header&text=Demid6&fontSize=80&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Engineer%20%E2%80%A2%20Explorer&descAlignY=60&descColor=333333" />
+          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:e5e7eb&height=180&section=header&text=Demid6&fontSize=64&fontColor=111111&animation=fadeIn&fontAlignY=40" />
+  <img alt="Demid6" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:e5e7eb&height=180&section=header&text=Demid6&fontSize=64&fontColor=111111&animation=fadeIn&fontAlignY=40" />
 </picture>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Low-level+%26+High-level+Developer;Systems+%7C+Web+%7C+Math+%7C+Networks;01000011+01001111+01000100+01000101" />
+          srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=E5E7EB&center=true&vCenter=true&width=600&lines=3rd-year+CS+student;Learning+web+and+low-level+programming;Looking+for+an+internship" />
   <source media="(prefers-color-scheme: light)"
-          srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Low-level+%26+High-level+Developer;Systems+%7C+Web+%7C+Math+%7C+Networks;01000011+01001111+01000100+01000101" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Low-level+%26+High-level+Developer;Systems+%7C+Web+%7C+Math+%7C+Networks;01000011+01001111+01000100+01000101" />
+          srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=1F2937&center=true&vCenter=true&width=600&lines=3rd-year+CS+student;Learning+web+and+low-level+programming;Looking+for+an+internship" />
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=1F2937&center=true&vCenter=true&width=600&lines=3rd-year+CS+student;Learning+web+and+low-level+programming;Looking+for+an+internship" />
 </picture>
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=Demid6&style=for-the-badge&color=000000&label=PROFILE+VIEWS)
-&nbsp;
-![](https://img.shields.io/github/followers/Demid6?style=for-the-badge&color=000000&label=FOLLOWERS)
 
 </div>
 
 ---
 
-## ◈ Обо мне
+## Обо мне
 
-```bash
-$ whoami
-Demid6 — разработчик полного цикла.
-```
+Я студент 3 курса. Учусь программировать и стараюсь понимать, как всё устроено: от веб-приложений на Django до работы сетей и системных вещей на Linux.
 
-От ассемблера до веба.  
-От матанализа до TCP/IP.  
-Просто возьмите меня уже куда-нибудь, я очень нишевый.
-
-> _«Программист ошибается всего дважды за свою жизнь.
->  Первый раз при рождении, второй при выборе профессии.»_
-
-```bash
-$ contact
-Telegram: @DEMlDlK
-```
+Ищу стажировку, где можно расти и учиться у опытных коллег. Открыт к обратной связи и к любым вопросам по моим проектам.
 
 ---
 
-## ◈ Стек технологий
+## Стек
 
-### ⬢ Языки программирования
+**Использую в проектах**
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" height="45" title="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="45" height="45" title="PHP"/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=assemblyscript&logoColor=white"/>
-</p>
+**Изучаю и знаком по курсу**
 
-### ⬢ Веб и фреймворки
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" height="45" title="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" title="CSS3"/>
-</p>
-
-### ⬢ Базы данных
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" title="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" title="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45" height="45" title="SQLite"/>
-</p>
-
-### ⬢ Системы и сети
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" width="45" height="45" title="macOS"/>
-  <img src="https://img.shields.io/badge/TCP%2FIP-000000?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Computer%20Networks-111111?style=for-the-badge&logo=wireshark&logoColor=white"/>
-</p>
-
-### ⬢ Математика
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Mathematical%20Analysis-000000?style=for-the-badge&logo=wolfram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Discrete%20Math-111111?style=for-the-badge&logo=mathworks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Probability%20Theory-000000?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Numerical%20Methods-111111?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Mathematical%20Statistics-000000?style=for-the-badge&logo=scipy&logoColor=white"/>
-</p>
-
-### ⬢ Инструменты
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/TCP%2FIP-555555?style=flat-square" alt="TCP/IP"/>
 </p>
 
 ---
 
+## Проекты
+
+| Проект | Что это | Стек |
+|:--|:--|:--|
+| [**WEB**](https://github.com/Demid6/WEB) | Веб-приложение на Django. [Коротко: что делает приложение] | Django, Python, HTML/CSS |
+| **Системный инструмент** | В разработке: [одна фраза, что он будет делать] | C, Linux |
 
 ---
 
-## ◈ Проекты
+## Контакты
 
-<div align="center">
-
-| 🔥 Проект | 📋 Описание | 🏷️ Стек |
-|:---------:|:-----------:|:-------:|
-| [**WEB**](https://github.com/Demid6/WEB) | Full-stack веб-приложение | Django · Python · HTML/CSS |
-| 🟡 **В разработке** | Системный инструмент | C · Linux |
-| 🟡 **В разработке** | Новые проекты скоро... | ??? |
-
-</div>
-
----
+Telegram: [@DEMlDlK](https://t.me/DEMlDlK)
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:0d1117&height=120&section=footer&animation=fadeIn" />
+          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:0d1117&height=100&section=footer" />
   <source media="(prefers-color-scheme: light)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e0e0e0,100:ffffff&height=120&section=footer&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e0e0e0,100:ffffff&height=120&section=footer&animation=fadeIn" />
+          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e5e7eb,100:ffffff&height=100&section=footer" />
+  <img alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:e5e7eb,100:ffffff&height=100&section=footer" />
 </picture>
-
-**`> "Код — это поэзия, которая компилируется и побеждает"`**
-
-**[⬎ Наверх](#)**
 
 </div>
